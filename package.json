@@ -1,0 +1,20 @@
+// package.json
+{
+  "name": "l8-nodebase",
+  "version": "1.0.0",
+  "description": "Лабораторная работа 8: Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "build": "NODE_ENV=production node index.js",
+    "deploy": "NODE_ENV=domain node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "axios": "^1.5.0",
+    "bcrypt": "^5.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
