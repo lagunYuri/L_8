@@ -1,8 +1,7 @@
-// package.json
 {
   "name": "l8-nodebase",
   "version": "1.0.0",
-  "description": "Лабораторная работа 8: Node.js",
+  "description": "Лабораторная работа 8",
   "main": "index.js",
   "scripts": {
     "start": "nodemon index.js",
